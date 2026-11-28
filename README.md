@@ -2,9 +2,7 @@
 
 A minimal translator. Copy any text and it gets translated by an LLM.
 
-
-https://github.com/user-attachments/assets/4634c2e7-42ca-4cf5-907a-336d52fa0a03
-
+https://github.com/user-attachments/assets/dbf09121-0b18-4f8f-b085-edfdc465eecf
 
 
 ## Download
